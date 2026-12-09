@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-29)
+## Unreleased (2026-12-09)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`32955dc`](https://github.com/stdlib-js/stdlib/commit/32955dc0b3702c213291bdd1c5bab40156a5168b) - **docs:** document iterable behavior [(#15841)](https://github.com/stdlib-js/stdlib/pull/15841) _(by Philipp Burckhardt)_
 -   [`b04bbaf`](https://github.com/stdlib-js/stdlib/commit/b04bbafa83ab5f6cd8618a8f7cfc8290ed2c6623) - **docs:** update parameter types [(#14986)](https://github.com/stdlib-js/stdlib/pull/14986) _(by Philipp Burckhardt)_
 -   [`47e2cbf`](https://github.com/stdlib-js/stdlib/commit/47e2cbfd9223f5fa4da1ac4aa1f87ec9b000038b) - **docs:** fix and align TSDoc comments in `iter` declarations [(#12726)](https://github.com/stdlib-js/stdlib/pull/12726) _(by Philipp Burckhardt)_
